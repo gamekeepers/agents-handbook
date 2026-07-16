@@ -1,0 +1,13 @@
+/* Page byline (author/reviewer credit) — muted page chrome, clearly not paper metadata. */
+.byline {
+  font-size: 0.72rem;
+  color: var(--md-default-fg-color--light);
+  margin: 0 0 1rem;
+  letter-spacing: 0.01em;
+}
+.byline__role {
+  text-transform: uppercase;
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+  color: var(--md-default-fg-color--lighter);
+}

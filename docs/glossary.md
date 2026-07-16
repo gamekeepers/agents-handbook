@@ -17,8 +17,8 @@ Mechanisms that let an agent carry information across steps. Commonly split into
 ### Planning
 Deciding a sequence of actions toward a goal before (or while) acting — from simple step-by-step reasoning to explicit task decomposition and re-planning on failure.
 
-### Tool use / tool learning
-An agent invoking external functions (search, code execution, APIs) to act on the world or fetch information beyond the model's parameters.
+### Tool use
+Also called *tool learning*. An agent invoking external functions (search, code execution, APIs) to act on the world or fetch information beyond the model's parameters.
 
 ### LLM-as-judge
 Using an LLM to score or compare outputs against a rubric, in place of (or alongside) human raters. Fast and scalable, but carries biases (position, verbosity, self-preference) that must be controlled for.

@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{#
+  Byline: renders credit + accountability from page frontmatter.
+    authors:   who wrote THIS page (the note/synthesis), not the paper's authors
+    reviewers: who vouched for it
+  Label is section-aware so a paper note reads "Notes by …" (never "Author"),
+  which cannot be confused with the paper's own authors. Communal pages
+  (glossary, indexes) simply omit `authors`, so no byline renders.
+#}
+{% block content %}
+  {% if page.meta and page.meta.authors %}
+    {% set is_paper = page.file.src_uri.startswith("papers/") %}
+    <p class="byline">
+      <span class="byline__role">{% if is_paper %}Notes by{% else %}By{% endif %}</span>
+      {{ page.meta.authors | join(", ") }}
+      {%- if page.meta.reviewers %} · <span class="byline__role">Reviewed by</span> {{ page.meta.reviewers | join(", ") }}{% endif %}
+    </p>
+  {% endif %}
+  {{ super() }}
+{% endblock %}

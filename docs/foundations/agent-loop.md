@@ -15,7 +15,7 @@ flowchart LR
     P -->|goal met| D[Done]
 ```
 
-Terms used here are defined in the [glossary](../glossary.md): [agent](../glossary.md#agent), [planning](../glossary.md#planning), [tool use](../glossary.md#tool-use--tool-learning), [memory](../glossary.md#memory).
+Terms used here are defined in the [glossary](../glossary.md): [agent](../glossary.md#agent), [planning](../glossary.md#planning), [tool use](../glossary.md#tool-use), [memory](../glossary.md#memory).
 
 !!! note "Status: stub"
     Flesh out from the [LLM-agent survey note](../papers/2308.11432-llm-agent-survey.md): the profile / memory / planning / action decomposition, and ReAct as the canonical loop.
