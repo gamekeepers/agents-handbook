@@ -1,0 +1,10 @@
+nav:
+  - index.md
+  - foundations
+  - architecture
+  - evaluation
+  - patterns
+  - papers
+  - syntheses
+  - projects
+  - glossary.md

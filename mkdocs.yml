@@ -1,0 +1,48 @@
+site_name: Agents Handbook
+site_description: A shared, living knowledge base on LLM agents — architecture, evaluation, and the papers behind them.
+site_url: https://gamekeepers.github.io/agents-handbook/
+repo_url: https://github.com/gamekeepers/agents-handbook
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  icon:
+    repo: fontawesome/brands/github
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - toc.follow
+    - content.code.copy
+    - content.action.edit
+    - search.suggest
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle: { icon: material/weather-night, name: Switch to dark mode }
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle: { icon: material/weather-sunny, name: Switch to light mode }
+
+plugins:
+  - search
+  - tags
+  - awesome-pages                 # nav order via docs/.pages; new pages appear automatically
+  - git-revision-date-localized:  # "last updated" per page = freshness signal
+      enable_creation_date: true
+
+markdown_extensions:
+  - admonition
+  - footnotes
+  - attr_list
+  - md_in_html
+  - toc: { permalink: true }
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight
+  - pymdownx.arithmatex: { generic: true }
+  - pymdownx.tabbed: { alternate_style: true }
